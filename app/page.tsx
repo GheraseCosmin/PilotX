@@ -348,7 +348,7 @@ export default function Home() {
     <div className="flex h-screen bg-white overflow-hidden">
       <Sidebar
         chats={chats}
-        activeChat={activeChat}
+        activeChatId={activeChat}
         onChatSelect={handleChatSelect}
         onNewChat={handleNewChat}
         onDeleteChat={handleDeleteChat}
